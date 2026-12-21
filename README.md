@@ -35,3 +35,10 @@ All marketing copy is starter/demo content. The enquiry form does not save submi
 The homepage is focused on students in Classes 11 and 12 exploring medical and engineering pathways. The two handbook images were cropped from user-provided reference screenshots and are labelled as sample reference artwork on the website; replace them with Smartwell-owned or properly authorised material before publication.
 
 The visible "100+ students guided" metric is an illustrative demo figure requested for the prototype. Confirm the actual number before publishing it as a factual claim. Service descriptions and pathway labels are demo copy and should be checked against Smartwell's real services.
+
+
+## Latest user-supplied assets
+
+- `assets/Medical Pathway_ NEET UG 2026.png` and `assets/Engineering Admission Pathway 2026.png` are now used as the live pathway-card and enquiry-popup artwork.
+- `assets/POPUP.png` was uploaded as a 2-byte file and is not a valid image; the website uses a responsive HTML popup built from the two valid pathway images instead.
+- The popup appears once per browser tab after a short delay and can be dismissed with the close button, Escape, or by choosing a pathway.
