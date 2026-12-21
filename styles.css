@@ -92,3 +92,38 @@ body.popup-open{overflow:hidden}
   .popup-pathways{grid-template-columns:1fr}
   .popup-pathway img{width:65px;height:70px}
 }
+
+/* ===== Header CTA — fully rounded pill ===== */
+.nav-cta{border-radius:999px;padding:13px 23px;transition:background .2s,transform .2s}
+.nav-cta:hover{background:#123f7a;transform:translateY(-1px)}
+
+/* ===== Testimonials collage (replaces intro heading) ===== */
+.testimonial-hero{position:relative;margin-top:34px;min-height:640px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #edeff0;border-radius:30px;box-shadow:0 30px 70px rgba(20,36,58,.07);overflow:hidden}
+.collage-lines{position:absolute;inset:0;pointer-events:none}
+.collage-lines i{position:absolute;top:0;bottom:0;border-left:1px dashed #e9ebe6}
+.collage-photos{position:absolute;inset:0}
+.collage-photo{position:absolute;left:var(--l);top:var(--t);width:var(--w);aspect-ratio:3/4;object-fit:cover;border-radius:14px;background:linear-gradient(135deg,#e9efe6,#dee7f1);box-shadow:0 16px 32px rgba(18,36,60,.13);z-index:2}
+.collage-content{position:relative;z-index:3;width:min(44%,480px);padding:140px 20px 55px;text-align:center}
+.collage-badge{display:inline-block;background:#f1f3ef;color:#4a5a6b;font-size:11px;font-weight:700;letter-spacing:.04em;padding:7px 17px;border-radius:999px}
+.collage-content h2{font-family:var(--display);font-size:clamp(30px,3.5vw,50px);line-height:1.14;letter-spacing:-.03em;font-weight:800;color:#111318;margin:22px 0 0}
+.collage-content h2 em{display:block;font-style:normal;color:#b4b8b1}
+.collage-content p{font-size:14px;line-height:1.7;color:#3f4a57;max-width:330px;margin:20px auto 0}
+.collage-button{display:inline-flex;align-items:center;gap:11px;margin-top:26px;background:#0b0c0e;color:#fff;font-size:13px;font-weight:600;padding:14px 27px;border-radius:999px;transition:background .2s,transform .2s}
+.collage-button:hover{background:#25d366;transform:translateY(-2px)}
+.collage-button span{font-size:15px}
+.intro-grid-single{grid-template-columns:1fr;margin-top:46px}
+.intro-grid-single .intro-text{max-width:790px}
+.intro-text p{font-size:13px;line-height:1.9;color:#4b5765}
+
+/* ===== WhatsApp floating button ===== */
+.whatsapp-float{background:#25d366;border-radius:999px;padding:11px 20px 11px 14px;gap:10px;box-shadow:0 12px 28px rgba(9,84,52,.32);transition:background .2s,transform .2s,box-shadow .2s}
+.whatsapp-float:hover{background:#1ebf59;transform:translateY(-2px);box-shadow:0 16px 32px rgba(9,84,52,.38)}
+.whatsapp-float .wa-icon{width:23px;height:23px;fill:#fff;display:block}
+.whatsapp-float small{font-size:11px;letter-spacing:.02em}
+
+@media(max-width:960px){
+  .testimonial-hero{min-height:0;display:block;padding:54px 26px}
+  .collage-photos,.collage-lines{display:none}
+  .collage-content{width:100%;padding:0}
+  .intro-grid-single{margin-top:34px}
+}
