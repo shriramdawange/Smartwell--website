@@ -63,3 +63,61 @@ document.querySelector("#enquiryForm")?.addEventListener("submit", event => {
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+// Accessible admissions enquiry popup. Uses the two uploaded pathway posters;
+// sessionStorage prevents it reopening after the visitor closes it in this tab.
+(() => {
+  const popup = document.querySelector("#admissionsPopup");
+  const closeButton = document.querySelector("#closeAdmissionsPopup");
+  if (!popup || !closeButton) return;
+
+  let previousFocus = null;
+  let popupTimer = null;
+
+  const openPopup = () => {
+    if (popup.classList.contains("is-open")) return;
+    previousFocus = document.activeElement;
+    popup.classList.add("is-open");
+    popup.setAttribute("aria-hidden", "false");
+    document.body.classList.add("popup-open");
+    closeButton.focus();
+  };
+
+  const closePopup = () => {
+    popup.classList.remove("is-open");
+    popup.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("popup-open");
+    try { sessionStorage.setItem("smartwellAdmissionsPopupDismissed", "1"); } catch (_) {}
+    if (previousFocus && typeof previousFocus.focus === "function") previousFocus.focus();
+  };
+
+  closeButton.addEventListener("click", closePopup);
+  popup.addEventListener("click", event => {
+    if (event.target === popup) closePopup();
+  });
+  popup.querySelectorAll("[data-service]").forEach(link => {
+    link.addEventListener("click", () => {
+      closePopup();
+    });
+  });
+  document.addEventListener("keydown", event => {
+    if (!popup.classList.contains("is-open")) return;
+    if (event.key === "Escape") closePopup();
+    if (event.key === "Tab") {
+      const focusable = [...popup.querySelectorAll("a[href], button:not([disabled])")];
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault(); last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault(); first.focus();
+      }
+    }
+  });
+
+  let alreadyDismissed = false;
+  try { alreadyDismissed = sessionStorage.getItem("smartwellAdmissionsPopupDismissed") === "1"; } catch (_) {}
+  if (!alreadyDismissed) popupTimer = window.setTimeout(openPopup, 9000);
+  window.addEventListener("pagehide", () => window.clearTimeout(popupTimer), { once: true });
+})();
