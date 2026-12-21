@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0d2b55" />
+  <meta name="theme-color" content="#f1f3ef" />
   <meta name="description" content="Smartwell Educational Consultancy & Multiservices — thoughtful education guidance, admissions support and student services." />
   <title>Smartwell | Your Future, Guided Well</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
   <div class="announcement"><span class="pulse"></span> Admissions guidance for the 2027 academic season <a href="#contact">Talk to an advisor <span>↗</span></a></div>
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="Smartwell home">
-      <img src="assets/smartwell-logo.webp" alt="Smartwell Educational Consultancy and Multiservices logo" />
+      <span class="brand-emblem" aria-hidden="true">S<span>✳</span></span>
       <span class="brand-copy"><strong>Smartwell</strong><small>EDUCATIONAL CONSULTANCY</small></span>
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -26,45 +26,73 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-bg-orb orb-one"></div><div class="hero-bg-orb orb-two"></div>
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT CHAPTER STARTS HERE</div>
-          <h1>Big dreams.<br><em>Clear direction.</em><br>A future that fits you.</h1>
-          <p class="hero-lede">The right education choices can change everything. Get friendly, practical guidance for your next step — from course selection to admissions support.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#contact">Start your journey <span>↗</span></a><a class="text-link" href="#services"><span class="play">▶</span> Explore our services</a></div>
-          <div class="hero-proof"><div class="avatar-stack"><span>✦</span><span>✓</span><span>↗</span></div><div><strong>Guidance with you at every step</strong><small>Students • Parents • Professionals</small></div></div>
+    
+    <section class="hero hero-student" aria-label="Smartwell student guidance">
+      <div class="hero-shell">
+        <div class="hero-topline"><span>SMARTWELL / EDUCATIONAL CONSULTANCY</span><span>GUIDANCE FOR CLASS XI & XII</span></div>
+        <div class="hero-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR DREAM CAREER STARTS WITH THE RIGHT CHOICE</div>
+          <h1>Choose your path.<br><em>We’ll guide the way.</em></h1>
+          <p>Thoughtful counselling for students in 11th and 12th — from choosing the right stream to understanding medical and engineering admission pathways.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#contact">Talk to a counsellor <span>↗</span></a><a class="text-link" href="#programmes"><span class="play">↓</span> Explore pathways</a></div>
         </div>
-        <div class="hero-visual">
-          <div class="photo-frame"><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1100&q=85" alt="University students celebrating together" /></div>
-          <div class="floating-note note-top"><span class="note-icon">✦</span><div><strong>Your goals, first</strong><small>Guidance built around you</small></div></div>
-          <div class="floating-note note-bottom"><div class="note-icon green">✓</div><div><strong>One step at a time</strong><small>From questions to confidence</small></div></div>
-          <div class="hero-stamp"><span>SMART</span><strong>WELL</strong><small>YOUR FUTURE, GUIDED WELL</small></div>
+        <div class="pathway-grid" id="programmes">
+          <article class="pathway-card pathway-medical">
+            <div class="pathway-image">
+              <img src="assets/medical-handbook.webp" alt="Medical admission process handbook reference artwork for NEET UG 2026" />
+              <span class="image-label">MEDICAL • NEET UG</span><span class="image-index">01</span>
+            </div>
+            <div class="pathway-copy">
+              <div class="pathway-kicker">FOR FUTURE DOCTORS · CLASS XI–XII</div>
+              <h2>Medical pathway</h2>
+              <p>Get clarity on NEET UG, medical courses, eligibility, counselling rounds and the admission journey.</p>
+              <div class="pathway-tags"><span>NEET UG</span><span>MBBS</span><span>BDS</span><span>AYUSH</span></div>
+              <a href="#contact" data-service="Medical / NEET UG guidance">Explore medical guidance <span>↗</span></a>
+            </div>
+          </article>
+          <article class="pathway-card pathway-engineering">
+            <div class="pathway-image">
+              <img src="assets/engineering-handbook.webp" alt="Engineering admission process handbook reference artwork for JEE and MHT-CET 2026" />
+              <span class="image-label">ENGINEERING • JEE / CET</span><span class="image-index">02</span>
+            </div>
+            <div class="pathway-copy">
+              <div class="pathway-kicker">FOR FUTURE ENGINEERS · CLASS XI–XII</div>
+              <h2>Engineering pathway</h2>
+              <p>Understand JEE, MHT-CET, course choices, college options, CAP and admission steps.</p>
+              <div class="pathway-tags"><span>JEE</span><span>MHT-CET</span><span>B.E. / B.Tech</span><span>CAP</span></div>
+              <a href="#contact" data-service="Engineering / JEE guidance">Explore engineering guidance <span>↗</span></a>
+            </div>
+          </article>
         </div>
+        <div class="hero-metrics">
+          <div><strong>100+</strong><span>students guided*</span></div>
+          <div><strong>02</strong><span>career pathways</span></div>
+          <div><strong>XI–XII</strong><span>focused student support</span></div>
+          <div><strong>1:1</strong><span>personal counselling</span></div>
+        </div>
+        <p class="hero-demo-note">*100+ is an illustrative demo figure and must be replaced with Smartwell’s verified count before publication. Handbook images are sample reference artwork, not Smartwell publications.</p>
       </div>
-      <div class="hero-bottom"><span>EDUCATION. OPPORTUNITY. POSSIBILITY.</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
 
-    <section class="trust-strip"><div><strong>01</strong><span>Personalised guidance</span></div><div><strong>02</strong><span>Clear next steps</span></div><div><strong>03</strong><span>Student-first support</span></div><div><strong>04</strong><span>Here when you need us</span></div></section>
+    
 
     <section class="section intro-section" id="about">
       <div class="section-kicker">A LITTLE ABOUT SMARTWELL <span>✳</span></div>
-      <div class="intro-grid"><h2>Education decisions<br>should feel <em>exciting,</em><br>not overwhelming.</h2>
-        <div class="intro-text"><p>Choosing a course, college or career path comes with a lot of questions. Smartwell Educational Consultancy & Multiservices is here to make the process easier to understand — with approachable guidance, useful information and support that keeps your goals in focus.</p><p>We believe every student deserves to make informed decisions with confidence. No pressure. No confusing jargon. Just a clearer way forward.</p><a class="under-link" href="#journey">Get to know our approach <span>↗</span></a></div>
+      <div class="intro-grid"><h2>The right choice<br>starts with <em>good guidance.</em></h2>
+        <div class="intro-text"><p>Choosing subjects in 11th, planning for entrance exams and selecting a college can feel like a lot to manage. Smartwell helps students and parents understand the options, compare pathways and plan the next step with confidence.</p><p>Our focus is on students in Classes 11 and 12 who are exploring medical and engineering careers. We make complex admission journeys easier to understand, one conversation at a time.</p><a class="under-link" href="#journey">Get to know our approach <span>↗</span></a></div>
       </div>
       <div class="values-row"><div><span class="value-icon">◎</span><strong>Listen first</strong><small>Your interests and ambitions shape the conversation.</small></div><div><span class="value-icon">✳</span><strong>Make it clear</strong><small>Understand your options and what comes next.</small></div><div><span class="value-icon">↗</span><strong>Move forward</strong><small>Take practical steps with support along the way.</small></div></div>
     </section>
 
     <section class="services-section section" id="services">
-      <div class="services-heading"><div><div class="section-kicker light">WHAT WE CAN HELP WITH <span>✳</span></div><h2>Find the support<br>that moves you <em>forward.</em></h2></div><p>Whether you are choosing what to study or figuring out what to do next, start with the area where you need a little clarity.</p></div>
+      <div class="services-heading"><div><div class="section-kicker light">SUPPORT AT EVERY STAGE <span>✳</span></div><h2>From school choices<br>to your <em>next destination.</em></h2></div><p>Clear, student-first guidance for the decisions that matter during Classes 11 and 12.</p></div>
       <div class="service-grid">
-        <article class="service-card"><div class="service-number">01 / GUIDANCE</div><div class="service-symbol">⌁</div><h3>Course & career<br>counselling</h3><p>Explore options that align with your interests, strengths and ambitions.</p><a href="#contact" data-service="Course & career counselling">Ask us about this <span>↗</span></a></article>
-        <article class="service-card featured"><div class="service-number">02 / ADMISSIONS</div><div class="service-symbol">↗</div><h3>Admission<br>assistance</h3><p>Understand application steps, documents and the admission process.</p><a href="#contact" data-service="Admission assistance">Ask us about this <span>↗</span></a></article>
-        <article class="service-card"><div class="service-number">03 / STUDENT SUPPORT</div><div class="service-symbol">✳</div><h3>Student<br>services</h3><p>Get help navigating essential education-related services and information.</p><a href="#contact" data-service="Student services">Ask us about this <span>↗</span></a></article>
-        <article class="service-card"><div class="service-number">04 / MULTISERVICES</div><div class="service-symbol">＋</div><h3>Multiservice<br>support</h3><p>Ask our team about available documentation and other support services.</p><a href="#contact" data-service="Multiservice support">Ask us about this <span>↗</span></a></article>
+        <article class="service-card"><div class="service-number">01 / CLASS XI–XII</div><div class="service-symbol">◎</div><h3>Stream & subject<br>planning</h3><p>Understand subject combinations, academic direction and career options before making key choices.</p><a href="#contact" data-service="Class 11 & 12 academic planning">Ask us about this <span>↗</span></a></article>
+        <article class="service-card featured"><div class="service-number">02 / MEDICAL</div><div class="service-symbol">✚</div><h3>NEET & medical<br>admissions</h3><p>Explore NEET UG, medical course options, eligibility and counselling processes.</p><a href="#contact" data-service="Medical / NEET UG guidance">Ask us about this <span>↗</span></a></article>
+        <article class="service-card"><div class="service-number">03 / ENGINEERING</div><div class="service-symbol">⌁</div><h3>JEE & engineering<br>admissions</h3><p>Get oriented around JEE, MHT-CET, engineering branches and college pathways.</p><a href="#contact" data-service="Engineering / JEE guidance">Ask us about this <span>↗</span></a></article>
+        <article class="service-card"><div class="service-number">04 / ADMISSIONS</div><div class="service-symbol">↗</div><h3>College & counselling<br>support</h3><p>Understand application timelines, documents, counselling rounds and next steps.</p><a href="#contact" data-service="College admission counselling">Ask us about this <span>↗</span></a></article>
       </div>
-      <p class="services-disclaimer">Service availability and eligibility are confirmed individually during consultation. Smartwell is an independent consultancy and does not represent or guarantee decisions by educational institutions.</p>
+      <p class="services-disclaimer">Smartwell provides independent guidance. Entrance exam results, eligibility and admission decisions are determined by the relevant authorities and institutions. No admission or rank is guaranteed.</p>
     </section>
 
     <section class="journey-section section" id="journey">
@@ -86,8 +114,8 @@
       </div>
     </section>
 
-    <section class="contact-section" id="contact"><div class="contact-glow"></div><div class="contact-inner"><div class="contact-copy"><div class="section-kicker light">YOUR NEXT STEP STARTS WITH A HELLO <span>✳</span></div><h2>Let's make your<br>next move <em>count.</em></h2><p>Have a question or need help choosing a direction? Tell us a little about what you are looking for. We will be happy to hear from you.</p><div class="contact-detail"><span>✉</span><div><small>EMAIL</small><strong>hello@smartwell.example</strong></div></div><div class="contact-detail"><span>⌖</span><div><small>VISIT US</small><strong>Office address to be confirmed</strong></div></div><div class="contact-detail"><span>◷</span><div><small>OFFICE HOURS</small><strong>Contact us to arrange a visit</strong></div></div></div>
-      <form class="enquiry-form" id="enquiryForm"><div class="form-heading"><strong>Start a conversation</strong><span>We'd love to hear from you.</span></div><label>Your name<input name="name" placeholder="e.g. Aditi Sharma" required /></label><div class="form-row"><label>Phone / WhatsApp<input name="phone" type="tel" placeholder="+91 00000 00000" required /></label><label>I'm interested in<select name="service" id="serviceSelect" required><option value="">Choose a service</option><option>Course & career counselling</option><option>Admission assistance</option><option>Student services</option><option>Multiservice support</option><option>General enquiry</option></select></label></div><label>Your message<textarea name="message" rows="3" placeholder="Tell us a little about what you need..."></textarea></label><button class="button button-primary submit-button" type="submit">Send enquiry on WhatsApp <span>↗</span></button><small class="form-note">This demo form opens WhatsApp with your enquiry. No information is stored on this website.</small><p class="form-status" role="status" aria-live="polite"></p></form>
+    <section class="contact-section" id="contact"><div class="contact-glow"></div><div class="contact-inner"><div class="contact-copy"><div class="section-kicker light">YOUR NEXT STEP STARTS WITH A HELLO <span>✳</span></div><h2>Let's make your<br>next move <em>count.</em></h2><p>Have a question or need help choosing a direction? Tell us your class, preferred pathway and what you would like guidance with. We will be happy to hear from you.</p><div class="contact-detail"><span>✉</span><div><small>EMAIL</small><strong>hello@smartwell.example</strong></div></div><div class="contact-detail"><span>⌖</span><div><small>VISIT US</small><strong>Office address to be confirmed</strong></div></div><div class="contact-detail"><span>◷</span><div><small>OFFICE HOURS</small><strong>Contact us to arrange a visit</strong></div></div></div>
+      <form class="enquiry-form" id="enquiryForm"><div class="form-heading"><strong>Start a conversation</strong><span>We'd love to hear from you.</span></div><label>Your name<input name="name" placeholder="e.g. Aditi Sharma" required /></label><div class="form-row"><label>Phone / WhatsApp<input name="phone" type="tel" placeholder="+91 00000 00000" required /></label><label>I'm interested in<select name="service" id="serviceSelect" required><option value="">Choose a service</option><option>Class 11 & 12 academic planning</option><option>Medical / NEET UG guidance</option><option>Engineering / JEE guidance</option><option>College admission counselling</option><option>General enquiry</option></select></label></div><label>Your message<textarea name="message" rows="3" placeholder="Tell us a little about what you need..."></textarea></label><button class="button button-primary submit-button" type="submit">Send enquiry on WhatsApp <span>↗</span></button><small class="form-note">Demo form: your enquiry is prepared for WhatsApp. No information is stored on this website.</small><p class="form-status" role="status" aria-live="polite"></p></form>
     </div></section>
 
     <section class="map-section"><div class="map-copy"><div class="section-kicker">COME SAY HELLO <span>✳</span></div><h2>Good conversations<br>start <em>here.</em></h2><p>Planning a visit? Confirm our office location with the team before travelling.</p><a class="under-link" href="https://www.google.com/maps/search/?api=1&query=Smartwell+Educational+Consultancy" target="_blank" rel="noopener">Find us on Google Maps <span>↗</span></a></div><div class="map-frame"><iframe title="Smartwell location search on Google Maps" src="https://www.google.com/maps?q=educational%20consultancy%20Pune%20Maharashtra&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map-label"><span>⌖</span><div><strong>Smartwell</strong><small>Confirm exact office location before visiting</small></div></div></div></section>

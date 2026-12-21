@@ -28,3 +28,10 @@ Open `index.html` in a browser, or serve this directory with any static web serv
 ## Demo data
 
 All marketing copy is starter/demo content. The enquiry form does not save submissions to a database. It opens WhatsApp after the real business number is configured. No student portal, admin dashboard, lead CRM or backend storage is included in this static website.
+
+
+## Student guidance content and demo assets
+
+The homepage is focused on students in Classes 11 and 12 exploring medical and engineering pathways. The two handbook images were cropped from user-provided reference screenshots and are labelled as sample reference artwork on the website; replace them with Smartwell-owned or properly authorised material before publication.
+
+The visible "100+ students guided" metric is an illustrative demo figure requested for the prototype. Confirm the actual number before publishing it as a factual claim. Service descriptions and pathway labels are demo copy and should be checked against Smartwell's real services.
