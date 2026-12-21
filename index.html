@@ -39,7 +39,7 @@
         <div class="pathway-grid" id="programmes">
           <article class="pathway-card pathway-medical">
             <div class="pathway-image">
-              <img src="assets/medical-handbook.webp" alt="Medical admission process handbook reference artwork for NEET UG 2026" />
+              <img src="assets/Medical%20Pathway_%20NEET%20UG%202026.png" alt="Medical admission process handbook cover for NEET UG 2026" loading="lazy" decoding="async" />
               <span class="image-label">MEDICAL • NEET UG</span><span class="image-index">01</span>
             </div>
             <div class="pathway-copy">
@@ -52,7 +52,7 @@
           </article>
           <article class="pathway-card pathway-engineering">
             <div class="pathway-image">
-              <img src="assets/engineering-handbook.webp" alt="Engineering admission process handbook reference artwork for JEE and MHT-CET 2026" />
+              <img src="assets/Engineering%20Admission%20Pathway%202026.png" alt="Engineering admission process handbook cover for JEE and MHT-CET 2026" loading="lazy" decoding="async" />
               <span class="image-label">ENGINEERING • JEE / CET</span><span class="image-index">02</span>
             </div>
             <div class="pathway-copy">
@@ -70,7 +70,7 @@
           <div><strong>XI–XII</strong><span>focused student support</span></div>
           <div><strong>1:1</strong><span>personal counselling</span></div>
         </div>
-        <p class="hero-demo-note">*100+ is an illustrative demo figure and must be replaced with Smartwell’s verified count before publication. Handbook images are sample reference artwork, not Smartwell publications.</p>
+        <p class="hero-demo-note">*100+ is a demo figure pending confirmation from Smartwell. Handbook covers shown are 2026 reference editions; confirm the current admission-year material with Smartwell.</p>
       </div>
     </section>
 
@@ -125,5 +125,25 @@
 
   <a class="whatsapp-float" href="#" id="whatsappFloat" aria-label="Chat with Smartwell on WhatsApp"><span>◉</span><small>Chat with us</small></a>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="admissions-overlay" id="admissionsPopup" aria-hidden="true">
+    <section class="admissions-dialog" role="dialog" aria-modal="true" aria-labelledby="popupTitle" aria-describedby="popupDescription">
+      <button class="admissions-close" type="button" id="closeAdmissionsPopup" aria-label="Close admissions popup">×</button>
+      <div class="popup-kicker">SMARTWELL / STUDENT GUIDANCE</div>
+      <h2 id="popupTitle">Planning your next step after Class XII?</h2>
+      <p id="popupDescription">Choose the pathway you are exploring and speak with our counselling team.</p>
+      <div class="popup-pathways">
+        <a href="#contact" class="popup-pathway" data-service="Medical / NEET UG guidance">
+          <img src="assets/Medical%20Pathway_%20NEET%20UG%202026.png" alt="" loading="lazy" />
+          <span>Medical <small>NEET UG guidance ↗</small></span>
+        </a>
+        <a href="#contact" class="popup-pathway" data-service="Engineering / JEE guidance">
+          <img src="assets/Engineering%20Admission%20Pathway%202026.png" alt="" loading="lazy" />
+          <span>Engineering <small>JEE / MHT-CET guidance ↗</small></span>
+        </a>
+      </div>
+      <p class="popup-footnote">Independent counselling. Admission outcomes are decided by the respective authorities and institutions.</p>
+    </section>
+  </div>
   <script src="script.js"></script>
 </body></html>
